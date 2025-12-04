@@ -1,0 +1,193 @@
+/* Modern Reset & Typography */
+:root {
+  --primary-color: #3b5998;
+  --bg-color-light: #f0f2f5;
+  --bg-color-dark: #121212;
+  --card-bg-light: #ffffff;
+  --card-bg-dark: #1e1e1e;
+  --text-color-light: #333333;
+  --text-color-dark: #e0e0e0;
+}
+
+body {
+  background-color: var(--bg-color-light);
+  color: var(--text-color-light);
+  line-height: 1.6;
+}
+
+body.dark {
+  background-color: var(--bg-color-dark);
+  color: var(--text-color-dark);
+}
+
+/* Sidebar Customization */
+.ant-layout-sider {
+    box-shadow: 2px 0 8px 0 rgba(29, 35, 41, 0.05);
+    z-index: 10;
+}
+.ant-menu-item {
+    margin: 4px 8px !important;
+    width: auto !important;
+    border-radius: 6px;
+    transition: all 0.3s;
+}
+
+/* Card Improvements */
+.ant-card {
+    border-radius: 12px;
+    border: none;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+    margin-bottom: 24px;
+    transition: all 0.3s ease;
+}
+.ant-card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.08);
+}
+.ant-card-head {
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+    font-weight: 600;
+}
+
+body.dark .ant-card {
+    background-color: var(--card-bg-dark);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+}
+body.dark .ant-card-head {
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+    color: #fff;
+}
+body.dark .ant-card-meta-title,
+body.dark .ant-card-head-title {
+    color: #fff;
+}
+body.dark .ant-card-body {
+    color: #e0e0e0;
+}
+
+/* Button Refinement */
+.ant-btn {
+    border-radius: 6px;
+    box-shadow: none;
+    font-weight: 500;
+}
+.ant-btn-primary {
+    box-shadow: 0 2px 0 rgba(0, 0, 0, 0.045);
+}
+
+/* Input Fields */
+.ant-input {
+    border-radius: 6px;
+    padding: 6px 11px;
+}
+body.dark .ant-input,
+body.dark .ant-input-password {
+    background-color: #2c2c2c;
+    border-color: #444;
+    color: #fff;
+}
+body.dark .ant-input:focus,
+body.dark .ant-input-password:focus {
+    border-color: #1890ff;
+    box-shadow: 0 0 0 2px rgba(24, 144, 255, 0.2);
+}
+
+/* Login Page Specifics */
+/* Ensure the layout takes full height */
+#app.login-app {
+    min-height: 100vh;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%) !important;
+}
+
+/* Hide old waves if present */
+.waves-header {
+    display: none !important;
+}
+
+/* Fix background color overlay issue */
+.login-app .ant-layout-content {
+    background-color: transparent !important;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    flex-direction: column;
+}
+
+/* Fix collapsed width issue */
+.login-app #login {
+    background: rgba(255, 255, 255, 0.95);
+    padding: 40px;
+    border-radius: 16px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+    min-width: 380px !important;
+    max-width: 450px !important;
+    width: 100% !important;
+    margin: 0 auto;
+    flex: 0 0 auto !important; /* Prevent flex shrinking */
+}
+
+/* Ensure inner columns/rows don't collapse */
+.login-app .ant-row-flex {
+    width: 100%;
+}
+
+body.dark #app.login-app {
+    background: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%) !important;
+}
+
+body.dark .login-app #login {
+    background: rgba(30, 30, 30, 0.9);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+/* Dashboard Progress Bars */
+.ant-progress-bg {
+    border-radius: 100px;
+}
+
+/* Tags */
+.ant-tag {
+    border-radius: 4px;
+    border: none;
+    padding: 1px 8px;
+    font-weight: 500;
+}
+
+/* Modal */
+.ant-modal-content {
+    border-radius: 12px;
+    overflow: hidden;
+}
+.ant-modal-header {
+    border-bottom: 1px solid rgba(0,0,0,0.06);
+}
+body.dark .ant-modal-content {
+    background-color: #2a2a2a;
+}
+body.dark .ant-modal-header {
+    background-color: #2a2a2a;
+    border-bottom: 1px solid rgba(255,255,255,0.06);
+}
+body.dark .ant-modal-title {
+    color: #fff;
+}
+body.dark .ant-modal-close {
+    color: rgba(255,255,255,0.7);
+}
+
+/* Fix text colors in dark mode */
+body.dark .ant-list-item-meta-title {
+    color: #fff;
+}
+body.dark .ant-list-item-meta-description {
+    color: rgba(255, 255, 255, 0.65);
+}
+
+/* Statistic title color */
+body.dark .ant-statistic-title {
+    color: rgba(255, 255, 255, 0.65);
+}
+body.dark .ant-statistic-content {
+    color: #fff;
+}
